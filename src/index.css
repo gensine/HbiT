@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body {
+  background: linear-gradient(to bottom, var(--color-blue-950) 0%, var(--color-blue-950) 70%, var(--color-blue-600) 100%);
+  color: var(--color-zinc-100);
+  min-height: 100vh;
+  background-attachment: fixed;
+}
